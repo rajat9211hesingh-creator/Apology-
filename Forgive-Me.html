@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forgive Me?</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+color:white;
+}
+
+.container{
+animation:fade 2s ease;
+}
+
+button{
+margin:10px;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+font-size:1rem;
+cursor:pointer;
+}
+
+.yes{
+background:white;
+color:#ff4d6d;
+}
+
+.no{
+background:#ff4d6d;
+color:white;
+}
+
+@keyframes fade{
+from{opacity:0; transform:scale(.8)}
+to{opacity:1; transform:scale(1)}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Will You Forgive Me? ❤️</h1>
+
+<button class="yes" onclick="celebrate()">Yes 💕</button>
+<button class="no" onmouseover="move(this)">No 😅</button>
+
+</div>
+
+<script>
+
+function celebrate(){
+
+confetti({
+particleCount:300,
+spread:150
+})
+
+alert("Thank you for forgiving me ❤️ I love you!")
+
+}
+
+function move(btn){
+
+btn.style.position="absolute"
+btn.style.left=Math.random()*80+"%"
+btn.style.top=Math.random()*80+"%"
+
+}
+
+</script>
+
+</body>
+</html>
